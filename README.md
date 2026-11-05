@@ -2,7 +2,8 @@
   <img src="https://files.catbox.moe/zkzyav.png" width="750" alt="DarkVisionOA Logo" />
   <h2>A MODDING FRAMEWORK FOR DISCORD</h2>
   <h2>CURRENT VERSION: DEV1.3.59</h2>
-  <h2>IF U HAVE ANY QUESTIONS: &lt;@898228838788657164&gt;</h2>
+  <h2>DARKVISIONOA WILL REMAIN EVEN IF DISCORD DECIDES TO PORT THEIR APPS TO RUST.</h2>
+  <h2>DARKVISIONOA WILL BE PORTED TO THE NEW RUST BASED APP IF IT GOES THROUGH.</h2>
   <p><sub>/ˈdɑːrkˈvɪʒən oʊpən ʌsɑr/ &nbsp;(dark-vi-zhun o-pen as-are)</sub></p>
   
   <a href="https://choosealicense.com/licenses/agpl-3.0/">
