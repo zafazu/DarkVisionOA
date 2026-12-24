@@ -1,50 +1,39 @@
 <div align="center">
   <img src="https://files.catbox.moe/zkzyav.png" width="750" alt="DarkVisionOA Logo" />
+
   <h2>A MODDING FRAMEWORK FOR DISCORD</h2>
-  <h2>CURRENT VERSION: DEV1.3.59</h2>
-  <h2>DARKVISIONOA WILL REMAIN EVEN IF DISCORD DECIDES TO PORT THEIR APPS TO RUST.</h2>
-  <h2>DARKVISIONOA WILL BE PORTED TO THE NEW RUST BASED APP IF IT GOES THROUGH.</h2>
-  <p><sub>/ˈdɑːrkˈvɪʒən oʊpən ʌsɑr/ &nbsp;(dark-vi-zhun o-pen as-are)</sub></p>
-  
+  <h2>CURRENT VERSION: DEV1.4.0</h2>
+</div>
+
+> [!CAUTION]
+> ## ⚠️ THIS PROJECT IS NO LONGER MAINTAINED!
+> DarkVisionOA has been discontinued due to Discord switching to Phoenix and will never release.<br>
+>Its unfinished src is left here.
+> 
+> **Use DarkVisionOA Phoenix Edition Instead once its released:**
+>
+> <p align="center">
+>   <a href="https://github.com/zafazu/DarkPhoenix">
+>     <img src="https://img.shields.io/badge/GO_TO-DARKPHOENIX-red?style=for-the-badge" alt="Go to DarkPhoenix" />
+>   </a>
+> </p>
+
+<div align="center">
+  <p>
+    <sub>/ˈdɑːrkˈvɪʒən oʊpən ʌsɑr/ &nbsp;(dark-vi-zhun o-pen as-are)</sub>
+  </p>
+
   <a href="https://choosealicense.com/licenses/agpl-3.0/">
     <img src="https://img.shields.io/badge/License-AGPL_v3-blue.svg" alt="License: AGPL v3">
   </a>
   <img src="https://img.shields.io/badge/Status-Personal_Project-orange" alt="Status: Personal Project">
-  
-  <br /><br />
 
+  <br /><br />
 </div>
 
 
 
-
-> [!IMPORTANT]
-> **WINDOWS ONLY**
-> <br>Unlike OpenAsar, DarkVisionOA only works on Windows.
-> 
-> **REQUIRES VENCORD**
-> <br>DarkVisionOA requires Vencord. Please ensure it is installed before proceeding.
-
-<br>
-
-
-
-<br>
-
-##  Features
-
-## Feature list soon
-
-<br>
-
-
-<br>
-
-## Installation
-
-*[Installation Guide Coming Soon]*
-
-## Dependencies
+## Dependencies that are used
 
 
 <div align="center">
